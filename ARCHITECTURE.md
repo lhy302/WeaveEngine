@@ -291,7 +291,7 @@ flowchart LR
     R2["帧描述 frame_plan()"]:::contract
     F2["render/contract/frame_plan.py<br/>270 行（同参数命中缓存复用）"]:::file
     R5["UBO 打包 pack_arrays"]:::contract
-    F5["render/contract/scene_ubo.py<br/>177 行（352 float 场景块）"]:::file
+    F5["render/contract/scene_ubo.py<br/>177 行（356 float 场景块）"]:::file
     R6["着色器源码 + 宏"]:::contract
     F6["render/contract/shaders.py 145<br/>shaders/ 27 文件（GLSL+SPIR-V）"]:::file
   end
@@ -730,7 +730,7 @@ sequenceDiagram
   L->>X: execute(plan)
   X->>D: 按 plan.passes 顺序逐个
   D->>U: pack_arrays(vp, 灯, 相机, ...)
-  U-->>D: 352 float 场景块
+  U-->>D: 356 float 场景块
   D-->>X: 绘制完成
   X-->>L: 呈现（PresentHealth 记账，唯一实现 render/gl/render.py）
 ```
@@ -751,7 +751,7 @@ sequenceDiagram
   R->>PL: frame_plan(...)（render/vk/renderer.py:1745）
   PL-->>R: 同一份 FramePlan
   R->>U: pack(vp, 灯, ...)（另一套 packer）
-  U-->>R: 352 float 场景块
+  U-->>R: 356 float 场景块
   R->>P: for spec in plan.passes
   P-->>R: queue.submit + present（PresentHealth 反向 import GL 的唯一实现，阈值不复制）
 ```
@@ -799,7 +799,7 @@ sequenceDiagram
 | 文件 | 行数 | 职责 |
 |---|---|---|
 | `render/contract/frame_plan.py` | 270 | 渲染 Pass 描述层（FramePlan / PassSpec），**纯数据，无后端依赖**；同参数命中缓存复用。 |
-| `render/contract/scene_ubo.py` | 177 | 场景参数**单一来源**（字段表 + std140 打包，352 float 场景块）。 |
+| `render/contract/scene_ubo.py` | 177 | 场景参数**单一来源**（字段表 + std140 打包，356 float 场景块）。 |
 | `render/contract/post.py` | 73 | 后处理链的开关与参数（tonemap + bloom）。 |
 | `render/contract/shaders.py` | 145 | 从引擎抽取的全部 GLSL 着色器源码常量。 |
 | `render/contract/shader_bindings.py` | 80 | post 链绑定号**单点表**。 |
