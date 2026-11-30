@@ -113,7 +113,7 @@ GLEngine  /  VkEngine               ← 各自实现 _backend_xxx（GPU 上传 /
 
 任何「这次不做 / 未核 / 已知差异」都必须写进：
 - 代码注释（就地）；
-- `docs/design/待裁决清单_beta6.md`（需人类拍板的）；
+- `docs/plan/Loom/0.1.0/beta6/待裁决清单_beta6.md`（需人类拍板的）；
 - 交付报告的「未做/未核清单」。
 
 **不许写「查不到」** —— 写「未核」。

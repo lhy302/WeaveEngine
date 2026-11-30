@@ -57,4 +57,4 @@
 ---
 
 > 文档索引见 [docs/README.md](docs/README.md)。
-> 待裁决清单见 [docs/design/待裁决清单_beta6.md](docs/design/待裁决清单_beta6.md)。
+> 待裁决清单见 [docs/plan/Loom/0.1.0/beta6/待裁决清单_beta6.md](docs/plan/Loom/0.1.0/beta6/待裁决清单_beta6.md)。
