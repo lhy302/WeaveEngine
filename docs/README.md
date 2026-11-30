@@ -14,7 +14,7 @@
 4. **查** [../ARCHITECTURE.md](../ARCHITECTURE.md) —— **功能↔文件↔关系的 23 张图**（改动前先定位影响面；开头有「先看这三张」导读；其中 **图 13 文件清单** / **图 19 验证体系** 最常查）。
 5. **跑** 环境自检 + 全量回归（命令见接手须知的「冷启动清单」）。**「全绿」必须自己重跑，不许沿用上一批的结论。**
 
-> **现行台账速查（2026-11-27）**：接手入口 [handoff/接手须知_beta7_20261117.md](handoff/接手须知_beta7_20261117.md) §9 · 架构唯一权威 [../ARCHITECTURE.md](../ARCHITECTURE.md)（图 13 / 图 19） · 待裁决 [design/待裁决清单_beta6.md](design/待裁决清单_beta6.md) · 延迟项落盘 [design/路线登记_后续版本.md](design/路线登记_后续版本.md) · 后端 API 一致性强制要求 [guides/开发要求_后端API一致_JVM模型.md](guides/开发要求_后端API一致_JVM模型.md) · 功能解耦/拆分强制要求 [guides/开发要求_功能解耦与模块化.md](guides/开发要求_功能解耦与模块化.md) · 发布说明真源 `tools/release_notes/`。
+> **现行台账速查（2026-11-27）**：接手入口 [handoff/接手须知_beta7_20261117.md](handoff/接手须知_beta7_20261117.md) §9 · 架构唯一权威 [../ARCHITECTURE.md](../ARCHITECTURE.md)（图 13 / 图 19） · 待裁决 [design/待裁决清单_beta6.md](design/待裁决清单_beta6.md) · 延迟项落盘 [design/路线登记_后续版本.md](design/路线登记_后续版本.md) · 后端 API 一致性强制要求 [guides/开发要求_后端API一致_JVM模型.md](guides/开发要求_后端API一致_JVM模型.md) · 功能解耦/拆分强制要求 [guides/开发要求_功能解耦与模块化.md](guides/开发要求_功能解耦与模块化.md) · **beta8 范围 [design/beta8开发计划与目标架构_20261130.md](design/beta8开发计划与目标架构_20261130.md)**（目标顶层图 + 5 条已定裁决） · 发布说明真源 `tools/release_notes/`。
 
 ---
 
@@ -57,6 +57,7 @@
 
 ### 路线与裁决
 - [路线登记_后续版本.md](design/路线登记_后续版本.md) —— **延迟项唯一落盘处**（beta7 / beta8 / 已取消留痕 / Hub 0.1.5 / 双后端专题）。
+- **★ [beta8开发计划与目标架构_20261130.md](design/beta8开发计划与目标架构_20261130.md)** —— **beta8 唯一范围真源**：重构后的**目标顶层设计图**（五层抽象 + 四个契约面 + 服务注册表，15 节点）+ 人类 2026-11-30 已裁决的 **5 条**（ImGui 只做编辑器 / 删 Qt 全迁 ImGui / 平台层用注册表 / 合并两份渲染帧 / 跨平台只留接口）+ beta8 范围 in·out + 阶段 P0~P5 + 验收绿线 + 风险排序 + 现有 23 张图挂树表。
 - [待裁决清单_beta6.md](design/待裁决清单_beta6.md) —— 需要人类拍板的问题集中缓存；已关闭项保留原值与裁决依据。
 - [beta6优化想法备忘.md](design/beta6优化想法备忘.md) —— 想到但因范围/风险没做的优化（RB/PF/AS/AN/ED/PL 六组）。
 
